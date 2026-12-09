@@ -10,6 +10,12 @@ The project currently contains 5,000 employee records in `employee_performance_d
 
 A 5,000-record employee dataset for analyzing workforce demographics, compensation, tenure, attendance, work locations, promotions, and performance scores.
 
+## Dashboard Screenshot
+
+![Employee performance and workforce productivity dashboard](Screenshot%202026-12-07%20134101.png)
+
+The dashboard summarizes total employees, average performance and salary, average absence days, promotion rate, performance by department and work location, and job-level distribution.
+
 ## Dataset Summary
 
 - **Records:** 5,000
